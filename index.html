@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="KUPA No.7 için hazırlanmış özgün, responsive ve interaktif kahve deneyimi." />
+    <meta name="author" content="Günay Koçan" />
+    <meta name="theme-color" content="#17182f" />
+    <title>KUPA No.7 — Yaz Serisi</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">İçeriğe geç</a>
+
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="KUPA No.7 ana sayfa">
+        <span class="brand-mark" aria-hidden="true"><span>07</span></span>
+        <span class="brand-name">KUPA <small>COFFEE LAB</small></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Menüyü aç</span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Ana menü">
+        <a href="#menu">Menü</a>
+        <a href="#hikaye">Hikâyemiz</a>
+        <a href="#rewards">Kupa Kulübü</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="store-link" href="#magaza" aria-label="Yakındaki mağazaları bul">
+          <span aria-hidden="true">⌖</span> Mağazalar
+        </a>
+        <button class="bag-button" type="button" aria-label="Sepet, 0 ürün">
+          Sepet <span class="bag-count" aria-hidden="true">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-photo" src="assets/kupa-no7-summer-drinks.webp" alt="Matcha, soğuk kahve ve pembe meyveli içeceklerden oluşan yaz seçkisi" fetchpriority="high" />
+        <div class="hero-shade"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">Batch 07 • Yaz serisi</p>
+          <h1 id="hero-title">SOĞUK.<br /><em>CESUR.</em></h1>
+          <p class="hero-description">Meyve, matcha ve uzun demlenmiş kahve. Günün ritmini seç; bardağını sana göre hazırlayalım.</p>
+          <a class="button button-light" href="#menu">İçeceğini keşfet <span aria-hidden="true">↘</span></a>
+        </div>
+
+        <div class="drink-switcher" aria-label="Öne çıkan içecekler">
+          <p>Bugün hangisi?</p>
+          <div class="drink-tabs" role="tablist" aria-label="İçecek seç">
+            <button class="drink-tab is-active" type="button" role="tab" aria-selected="true" data-drink="matcha">
+              <span class="swatch swatch-matcha"></span>
+              <span><b>Çilekli Matcha</b><small>Tatlı · Ferah</small></span>
+            </button>
+            <button class="drink-tab" type="button" role="tab" aria-selected="false" data-drink="coldbrew">
+              <span class="swatch swatch-coffee"></span>
+              <span><b>Vanilyalı Cold Brew</b><small>Yoğun · İpeksi</small></span>
+            </button>
+            <button class="drink-tab" type="button" role="tab" aria-selected="false" data-drink="dragon">
+              <span class="swatch swatch-dragon"></span>
+              <span><b>Pembe Limonata</b><small>Meyveli · Canlı</small></span>
+            </button>
+          </div>
+        </div>
+
+        <p class="hero-note">Kampanya görseli yapay zekâ ile bu demo için özgün olarak üretildi.</p>
+      </section>
+
+      <section class="menu-section" id="menu" aria-labelledby="menu-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow eyebrow-green">KUPA NO.7 MENÜSÜ</p>
+            <h2 id="menu-title">Bugünün<br />üçlüsü.</h2>
+          </div>
+          <p>Her biri farklı bir tempoya göre hazırlandı: sakin, canlı ya da tam gaz. Filtreleri kullan, bugünkü kupanı seç.</p>
+        </div>
+
+        <div class="filter-row" aria-label="Menü kategorileri">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Tümü</button>
+          <button class="filter-button" type="button" data-filter="coffee" aria-pressed="false">Kahve</button>
+          <button class="filter-button" type="button" data-filter="fresh" aria-pressed="false">Ferah</button>
+          <button class="filter-button" type="button" data-filter="sweet" aria-pressed="false">Tatlı</button>
+        </div>
+
+        <div class="product-grid" aria-live="polite">
+          <article class="product-card card-matcha" data-category="fresh sweet">
+            <div class="product-art" aria-hidden="true">
+              <span class="ingredient berry berry-one"></span><span class="ingredient berry berry-two"></span>
+              <div class="cup cup-matcha"><span class="ice"></span><span class="cup-sleeve">HAND<br />CRAFTED</span></div>
+            </div>
+            <div class="product-info">
+              <p class="product-tag">Batch 07 favorisi</p>
+              <h3>Çilekli Matcha Latte</h3>
+              <p>Çilek sosu, süt ve törensel matchanın ferah katmanları.</p>
+              <div class="product-bottom"><strong>₺185</strong><button class="add-button" type="button" data-product="Çilekli Matcha Latte" aria-label="Çilekli Matcha Latte sepete ekle">+</button></div>
+            </div>
+          </article>
+
+          <article class="product-card card-coffee" data-category="coffee">
+            <div class="product-art" aria-hidden="true">
+              <span class="ingredient bean bean-one"></span><span class="ingredient bean bean-two"></span>
+              <div class="cup cup-coffee"><span class="foam"></span><span class="cup-sleeve">SLOW<br />BREWED</span></div>
+            </div>
+            <div class="product-info">
+              <p class="product-tag">14 saat demlendi</p>
+              <h3>Vanilyalı Cold Brew</h3>
+              <p>Yavaş demlenmiş kahve ve kadifemsi vanilyalı krema.</p>
+              <div class="product-bottom"><strong>₺170</strong><button class="add-button" type="button" data-product="Vanilyalı Cold Brew" aria-label="Vanilyalı Cold Brew sepete ekle">+</button></div>
+            </div>
+          </article>
+
+          <article class="product-card card-pink" data-category="fresh sweet">
+            <div class="product-art" aria-hidden="true">
+              <span class="ingredient citrus citrus-one"></span><span class="ingredient citrus citrus-two"></span>
+              <div class="cup cup-pink"><span class="ice"></span><span class="cup-sleeve">SHAKEN<br />FRESH</span></div>
+            </div>
+            <div class="product-info">
+              <p class="product-tag">Kafeinsiz seçenek</p>
+              <h3>Pembe Pitaya Limonata</h3>
+              <p>Egzotik meyveler ve limonatayla canlı, buz gibi bir mola.</p>
+              <div class="product-bottom"><strong>₺175</strong><button class="add-button" type="button" data-product="Pembe Pitaya Limonata" aria-label="Pembe Pitaya Limonata sepete ekle">+</button></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="story-section" id="hikaye" aria-labelledby="story-title">
+        <div class="story-seal" aria-hidden="true"><span>07</span><small>SMALL BATCH</small></div>
+        <div class="story-copy">
+          <p class="eyebrow">YEDİNCİ DENEMEDE BULDUK</p>
+          <h2 id="story-title">İyi kahve tesadüf değil,<br /><em>merakın sonucudur.</em></h2>
+          <p>KUPA No.7, her reçeteyi küçük partiler hâlinde deneyen hayalî bir şehir kahvesi. Bu arayüz, markanın keşif duygusunu dijital bir deneyime dönüştürüyor.</p>
+          <a class="text-link" href="#magaza">Yakındaki demo noktayı bul <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section class="rewards-section" id="rewards" aria-labelledby="rewards-title">
+        <div class="rewards-card">
+          <div class="star-field" aria-hidden="true">✦ <span>✦</span> ✦</div>
+          <p class="eyebrow">KUPA KULÜBÜ</p>
+          <h2 id="rewards-title">Yedinci kupa<br /><em>bizden.</em></h2>
+          <p>Her siparişte bir dijital damga kazan. Altı damgayı tamamla, yedinci kupanı menüden sen seç.</p>
+          <button class="button button-dark" type="button" id="join-button">Kulübü keşfet</button>
+        </div>
+        <div class="rewards-steps">
+          <div><span>1</span><p><b>Kulübe katıl</b><br />Demo kartını birkaç saniyede oluştur.</p></div>
+          <div><span>2</span><p><b>Damgaları biriktir</b><br />Her kupada kartına yeni bir 07 eklenir.</p></div>
+          <div><span>3</span><p><b>Yedinciyi seç</b><br />Favori içeceğin bu kez bizden.</p></div>
+        </div>
+      </section>
+
+      <section class="store-section" id="magaza" aria-labelledby="store-title">
+        <div class="map-pattern" aria-hidden="true"><span class="pin pin-one">●</span><span class="pin pin-two">●</span><span class="pin pin-three">●</span></div>
+        <div class="store-copy">
+          <p class="eyebrow eyebrow-green">KUPA NO.7 NOKTALARI</p>
+          <h2 id="store-title">Kahve molan<br />birkaç adım ötede.</h2>
+          <form class="store-form" id="store-form">
+            <label for="location">Semt veya şehir</label>
+            <div class="location-field">
+              <input id="location" name="location" type="text" placeholder="Örn. Kadıköy" autocomplete="address-level2" />
+              <button type="submit" aria-label="Mağaza ara">→</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true"><span>07</span></span><span class="brand-name">KUPA <small>COFFEE LAB</small></span></a>
+      <p>KUPA No.7, Günay Koçan tarafından portfolyo amacıyla oluşturulmuş hayalî bir markadır.</p>
+      <div class="footer-links"><a href="#menu">Menü</a><a href="#hikaye">Hikâyemiz</a><a href="#rewards">Kupa Kulübü</a></div>
+      <p class="copyright">© 2026 KUPA No.7 — Portfolio concept by Günay Koçan</p>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <div class="modal" id="demo-modal" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" type="button" data-close-modal aria-label="Pencereyi kapat">×</button>
+        <span class="modal-star" aria-hidden="true">07</span>
+        <p class="eyebrow eyebrow-green">KUPA KULÜBÜ DEMOSU</p>
+        <h2 id="modal-title">İlk damgan hazır.</h2>
+        <p>Bu bir arayüz demosudur; gerçek üyelik oluşturulmaz. Akış, bir sadakat programının kullanıcı deneyimini göstermek için tasarlandı.</p>
+        <button class="button button-dark" type="button" data-close-modal>Tamamdır</button>
+      </div>
+    </div>
+  </body>
+</html>
